@@ -982,6 +982,7 @@ Arduino入门      STM32入门       第一份实习          S5决断:就业为
 |------|------|
 | [GNU Radio](https://github.com/gnuradio/gnuradio) | 开源软件无线电框架 |
 | [PySDR](https://pysdr.org/) | Python 软件无线电教程 |
+| [频域手记](https://yixiaoyang-stu.github.io/spectrum-notes/read-ofdm.html) | 中文 OFDM 交互演示，调节频偏观察子载波间干扰（免费，需 GitHub 或 ChatGPT 登录） |
 
 ---
 
